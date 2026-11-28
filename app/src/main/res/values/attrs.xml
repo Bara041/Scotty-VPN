@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="IconView">
+        <attr name="iv_name" format="string" />
+        <attr name="iv_tint" format="color" />
+    </declare-styleable>
+    <declare-styleable name="SpeedGraphView">
+        <attr name="sg_color1" format="color" />
+        <attr name="sg_color2" format="color" />
+        <attr name="sg_grid" format="boolean" />
+    </declare-styleable>
+</resources>

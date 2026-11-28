@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LIGHT theme (used when the sun/moon button switches to light). Dark colors are in values-night. -->
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg0">#F4F6FF</color>
+    <color name="bg1">#E9EDFF</color>
+    <color name="bg2">#DFD8FF</color>
+    <color name="card">#FFFFFF</color>
+    <color name="card_stroke">#9DB4FF</color>
+    <color name="card_sel_start">#7B4DFF</color>
+    <color name="card_sel_end">#4A2DD0</color>
+    <color name="text">#0E1340</color>
+    <color name="text2">#4A5590</color>
+    <color name="text3">#7C86B8</color>
+    <color name="accent_blue">#1E70F0</color>
+    <color name="accent_cyan">#0A9ED8</color>
+    <color name="accent_purple">#7B3DFF</color>
+    <color name="green">#17A862</color>
+    <color name="gold">#E0A100</color>
+    <color name="red">#E0324A</color>
+    <color name="track">#D5DBFF</color>
+    <color name="divider">#D3D9F7</color>
+    <color name="nav_bg">#F2FFFFFF</color>
+    <color name="nav_inactive">#6B76AA</color>
+    <color name="ic_bg">#0A0F3A</color>
+    <color name="dialog_bg">#FFFFFF</color>
+    <color name="input_bg">#EEF1FF</color>
+</resources>

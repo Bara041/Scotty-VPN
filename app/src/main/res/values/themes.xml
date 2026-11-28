@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Scotty" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:fontFamily">@font/poppins</item>
+        <item name="fontFamily">@font/poppins</item>
+        <item name="android:windowBackground">@drawable/bg_main</item>
+        <item name="android:statusBarColor">@color/bg0</item>
+        <item name="android:navigationBarColor">@color/bg2</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/text2</item>
+        <item name="android:textColorHint">@color/text3</item>
+        <item name="colorAccent">@color/accent_cyan</item>
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="colorControlActivated">@color/accent_cyan</item>
+        <item name="colorControlNormal">@color/text3</item>
+    </style>
+
+    <style name="ScottyDialog" parent="Theme.AppCompat.DayNight.Dialog.Alert">
+        <item name="android:fontFamily">@font/poppins</item>
+        <item name="fontFamily">@font/poppins</item>
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/text2</item>
+        <item name="android:textColorHint">@color/text3</item>
+        <item name="colorAccent">@color/accent_cyan</item>
+        <item name="colorControlActivated">@color/accent_cyan</item>
+        <item name="colorControlNormal">@color/text3</item>
+    </style>
+</resources>

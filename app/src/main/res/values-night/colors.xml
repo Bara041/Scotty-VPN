@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DARK theme = the default look from the design. -->
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg0">#04061A</color>
+    <color name="bg1">#0A0F3A</color>
+    <color name="bg2">#1B0B55</color>
+    <color name="card">#B30C1240</color>
+    <color name="card_stroke">#663D6BFF</color>
+    <color name="card_sel_start">#6A2BFF</color>
+    <color name="card_sel_end">#3A1B9A</color>
+    <color name="text">#FFFFFF</color>
+    <color name="text2">#A9B4E6</color>
+    <color name="text3">#7480B8</color>
+    <color name="accent_blue">#1E88FF</color>
+    <color name="accent_cyan">#19C6FF</color>
+    <color name="accent_purple">#9B4DFF</color>
+    <color name="green">#2FD17A</color>
+    <color name="gold">#FFC83D</color>
+    <color name="red">#FF5A6E</color>
+    <color name="track">#1B2260</color>
+    <color name="divider">#263070</color>
+    <color name="nav_bg">#E6070B2B</color>
+    <color name="nav_inactive">#8892C8</color>
+    <color name="ic_bg">#060A24</color>
+    <color name="dialog_bg">#0E1442</color>
+    <color name="input_bg">#0B1038</color>
+</resources>

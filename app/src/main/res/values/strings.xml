@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Scotty Pro VPN</string>
+    <!-- Where "Online Update" downloads servers.json from. Leave empty and set it in Settings, or put your URL here. -->
+    <string name="default_update_url"></string>
+    <!-- Your WhatsApp channel link (shown in the menu when not empty). -->
+    <string name="channel_url"></string>
+    <string name="share_text">Scotty Pro VPN - Secure. Fast. Unlimited.</string>
+    <string name="tutorial_text">1. Open the Servers tab and pick a server. The crown servers are the fastest.\n\n2. Go back to Home and tap Connect. Accept the Android VPN prompt (only the first time).\n\n3. Open Tunnel Pro to choose how to connect:\n   - Direct Connect sends everything through the VPN.\n   - Instagram, TikTok, Call Of Duty and WhatsApp packages send only that app through the VPN.\n\n4. Use IP Hunt to test which hosts work on your network, and Custom DNS if pages load slowly.\n\n5. Settings > Always-on VPN gives you a kill switch that blocks internet if the VPN drops.</string>
+    <string name="notes_text">Version 1.0.0\n\n- WireGuard engine (fast, modern, ChaCha20-Poly1305 encryption)\n- Server list with search, Recommended and All Networks tabs\n- Tunnel Pro: Direct, Instagram, TikTok, Call Of Duty and WhatsApp packages\n- File Config and Cloud Config import\n- IP Hunt, Custom DNS, Tethering help\n- Online and Offline server updates\n- Live speed, data usage and 7 day statistics\n- Dark and light themes</string>
+</resources>

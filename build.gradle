@@ -1,0 +1,11 @@
+// Scotty Pro VPN - Android Studio / CodeAssist compatible Gradle setup
+plugins {
+    id 'com.android.application' version '8.6.1' apply false
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
